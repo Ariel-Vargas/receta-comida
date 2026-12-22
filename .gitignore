@@ -1,0 +1,43 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+ENV/
+env/
+
+# Archivos compilados y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Exportaciones generadas para Power BI
+powerbi/
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Base de datos SQLite:
+*.db
+
+# Extensiones
+.claude
+
