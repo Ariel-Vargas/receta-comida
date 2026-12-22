@@ -3,7 +3,7 @@
 Proyecto de análisis de datos con demo web. Objetivos:
 
 1. **Analizar los ingredientes principales de la comida internacional** (incluyendo **Ecuador**) y los que distinguen a cada país.
-2. **Mostrar los ingredientes y las calorías de cada receta internacional**, calculadas a partir de calorías **scrapeadas de la web y guardadas en SQLite** (sin archivos CSV estáticos).
+2. **Mostrar los ingredientes y las calorías de cada receta internacional**, calculadas a partir de calorías **scrapeadas de la web y guardadas en SQLite** .
 3. **Con los ingredientes que hay en casa, proponer recetas y guiar su preparación paso a paso**, indicando sus calorías.
 
 La demo tiene tres pestañas:
@@ -54,7 +54,6 @@ python main.py
 
 ## Calorías en base de datos
 
-- Ya no se utiliza ningún archivo `tabla_calorias.csv`.
 - Todas las calorías por 100 g se obtienen por web scraping (`calories.info`, `tabladecalorias.net`, `FatSecret`, `OpenFoodFacts` y opcionalmente `USDA_API_KEY`) y se almacenan en la tabla `nutricion_ingredientes` de `cocinas.db` con su `fuente` y `fuente_url`.
 - Si una receta scrapeada (por ejemplo de Ecuador) publica sus calorías en metadatos `schema.org/Recipe` (`nutrition.calories`), se guardan directamente (`origen_calorias = 'scraping_receta'`); de lo contrario se calculan desde `nutricion_ingredientes` (`origen_calorias = 'scraping_ingredientes'`).
 
