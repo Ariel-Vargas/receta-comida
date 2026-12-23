@@ -14,7 +14,7 @@ from calorias import BASICOS
 from db import RUTA_DB
 
 st.set_page_config(page_title="Cocinas del mundo", page_icon="🍲", layout="wide")
-NARANJA, AZUL = "#E07A3F", "#3F7FBF"
+NARANJA, AZUL = "#FF965E", "#8AE2FF"
 CATEGORIAS = {
     "Beef": "Res", "Breakfast": "Desayuno", "Chicken": "Pollo", "Dessert": "Postre",
     "Goat": "Cabra", "Lamb": "Cordero", "Miscellaneous": "Varios", "Pasta": "Pasta",
